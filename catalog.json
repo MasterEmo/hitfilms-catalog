@@ -1,5 +1,5 @@
 {
-  "version": 1796912730,
+  "version": 1796913503,
   "total": 52,
   "items": [
     {
@@ -1918,12 +1918,12 @@
       "director": "Simon Hynd",
       "actors": "Charlotte Ritchie، Kiell Smith-Bynoe، Lolly Adefope",
       "qualities_json": "{\"1080p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.1080p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=563152727646\", \"720p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=839786730350\", \"480p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=711403770838\"}",
-      "download_groups_json": "{\"زیرنویس فارسی چسبیده بدون حذفیات\": [{\"quality\": \"WEB-DL 1080p\", \"encoder\": \"YIFY\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.1080p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=563152727646\"}, {\"quality\": \"WEB-DL 720p\", \"encoder\": \"YIFY\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=839786730350\"}, {\"quality\": \"WEB-DL 480p\", \"encoder\": \"unknown\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=711403770838\"}]}",
+      "download_groups_json": "{\"زیرنویس فارسی چسبیده بدون حذفیات\": [{\"encoder\": \"YIFY\", \"note\": \"\", \"quality\": \"WEB-DL 1080p\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.1080p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=563152727646\"}, {\"encoder\": \"YIFY\", \"note\": \"\", \"quality\": \"WEB-DL 720p\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=839786730350\"}, {\"encoder\": \"unknown\", \"note\": \"\", \"quality\": \"WEB-DL 480p\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Ghosts.the.Possession.of.Button.House.2026/SUB/Ghosts.the.Possession.of.Button.House.2026.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=711403770838\"}]}",
       "seasons_json": "{}",
       "is_favorite": 0,
       "source_url": "https://www.f2mk.top/90631/ghosts-the-possession-of-button-house-2026/",
-      "is_updated": 0,
-      "updated_at": 0.0,
+      "is_updated": 1,
+      "updated_at": 1796913500.9651105,
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     }
   ]
