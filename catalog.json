@@ -1,5 +1,5 @@
 {
-  "version": 1796931369,
+  "version": 1796932049,
   "total": 54,
   "items": [
     {
@@ -4004,5 +4004,70 @@
       "imdb_url": "",
       "bio": "James Tupper is a Canadian actor known for his roles as Jack Slattery on the ABC television series Men in Trees, Dr. Chris Sands on the NBC medical drama series Mercy, and David Clarke on ABC's Revenge. He also starred in the post-apocalyptic thriller Aftermath, on Space in Canada and Syfy in the U.S., and in the HBO series Big Little Lies."
     }
-  ]
+  ],
+  "slides": [
+    {
+      "item_id": 22,
+      "custom_title": "The Chosen",
+      "custom_summary": "یک ماهیگیر و زنی که با شیاطین در نبرد است، تنها دو تن از کسانی‌اند که عیسی به یاری‌شان می‌شتابد. این پیامبر، هر جا گوش شنوایی بیابد، پیام خود را با آن‌ها در میان می‌گذارد…",
+      "custom_image": "https://www.f2mk.top/wp-content/uploads/2026/11/nr0r7YTn1l84KLG1iCSO5ofHTvO-360x480.jpg",
+      "custom_bg": "https://www.f2mk.top/wp-content/uploads/2026/11/3abjN3JFMHWfkGxoaIAzii5IUZa.jpg",
+      "badge_text": "پیشنهاد ویژه • سریال",
+      "badge_icon": "star_filled"
+    },
+    {
+      "item_id": 28,
+      "custom_title": "Marshals",
+      "custom_summary": "کیسی داتن، تکاور سابق نیروی دریایی، مزرعه یلوستون را ترک می‌کند تا به مارشال‌های ایالات متحده بپیوندد. او با استفاده از مهارت‌های گاوچرانی و آموزش‌های نظامی خود با جرم و جنایت در ایالت مونتانا مبارزه می‌کند، در حالی که هم‌زمان با پیوندهای خانوادگی و فشارهای روحی ناشی از کار در نیروهای قانون نیز دست‌وپنجه نرم می‌کند.",
+      "custom_image": "https://www.f2mk.top/wp-content/uploads/2026/05/zV1MRb6eqx6Uj3NSXquZFfz75pa-360x480.jpg",
+      "custom_bg": "https://www.f2mk.top/wp-content/uploads/2026/10/ihT4s15wPjqXLblKlE6cwBhJVz4.jpg",
+      "badge_text": "پیشنهاد ویژه • سریال",
+      "badge_icon": "star_filled"
+    }
+  ],
+  "socials": [
+    {
+      "title": "صفحه اینستاگرام",
+      "url": "https://instagram.com",
+      "bg_color": "#AA007F"
+    },
+    {
+      "title": "تلگرام",
+      "url": "asdasd",
+      "bg_color": "#00FFFF"
+    }
+  ],
+  "site_settings": {
+    "fs_base_px": "13",
+    "fs_base_style": "normal",
+    "fs_hero_title_px": "28",
+    "fs_hero_title_style": "bold",
+    "fs_detail_title_px": "25",
+    "fs_detail_title_style": "bold",
+    "fs_card_title_px": "13",
+    "fs_card_title_style": "bold",
+    "fs_section_title_px": "17",
+    "fs_section_title_style": "bold",
+    "fs_view_all_px": "12",
+    "fs_view_all_style": "bold",
+    "fs_imdb_px": "11",
+    "fs_imdb_style": "bold",
+    "fs_summary_px": "14",
+    "fs_summary_style": "normal",
+    "fs_genres_px": "12",
+    "fs_genres_style": "bold",
+    "fs_cast_px": "12",
+    "fs_cast_style": "bold",
+    "footer_text": "کلیه حقوق مادی و معنوی این پلتفرم متعلق به HitFilms می‌باشد.",
+    "dl_tips": "برای دانلود با نمایش سرعت لحظه‌ای و قابلیت توقف (Pause) روی دانلود مستقیم بزنید. پخش آنلاین و تریلر مستقیماً درون پلیر داخلی اجرا می‌شوند. در صورت عدم دسترسی به لینک‌های خارجی، فیلترشکن یا پروکسی را بررسی کنید.",
+    "ad_enabled": "0",
+    "ad_html_css": "salam",
+    "slider_height": "700",
+    "net_mode": "normal",
+    "custom_sni": "",
+    "clean_ip": "",
+    "mirror_domain": "https://www.f2mk.top",
+    "fa_font": "Vazirmatn",
+    "en_font": "Vazirmatn"
+  }
 }
