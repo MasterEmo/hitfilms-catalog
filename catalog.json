@@ -1,6 +1,6 @@
 {
-  "version": 1796907196,
-  "total": 50,
+  "version": 1796908748,
+  "total": 51,
   "items": [
     {
       "id": 1,
@@ -1851,6 +1851,43 @@
       "is_updated": 0,
       "updated_at": 0.0,
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم کره‌ای\"]"
+    },
+    {
+      "id": 51,
+      "title": "Cold Copy 2023",
+      "category": "فیلم",
+      "home_section": "فیلم‌های به‌روز شده",
+      "episode_tag": "دوبله فارسی آپدیت شد",
+      "has_dub": 1,
+      "has_sub": 1,
+      "is_pinned": 0,
+      "year": "2023",
+      "genre": "جنایی، معمایی، هیجان انگیز",
+      "country": "United States",
+      "language": "English",
+      "duration": "96 دقیقه",
+      "release_date": "1405/09/19",
+      "imdb_score": "5.4",
+      "satisfaction": "76%",
+      "encoder": "unknown",
+      "subtitle_note": "زیرنویس فارسی چسبیده بدون حذفیات",
+      "dub_info": "دوبله صداوسیما (دوبله پیشفرض)\nمدیر دوبلاژ : بهمن هاشمی\nصدابردار : فرشید فرجی\nگویندگان : رضا آفتابی ، رضا الماسی ، دانیال الیاسی ، شراره حضرتی ، مونا خجسته ، زویا خلیل‌آذر ، آرزو روشناس ، نفیسه زاجکانی ‌ها ، پریا شفیعیان ، خسرو شمشیرگران ، خشایار شمشیرگران ، محمد صادقیان ، نرگس فولادوند ، امیرصالح کسروی و بهمن هاشمی\nدوبله شده در امور دوبلاژ سیما\nدوبله فیلیمو (دوبله دوم)",
+      "likes": 120,
+      "dislikes": 5,
+      "poster_url": "https://intocdn.top/wp-content/uploads/2025/05/6uvjR7tiSycXeDiOu5uXYvXML4X-360x480.webp",
+      "header_bg_url": "https://intocdn.top/wp-content/uploads/2025/05/47nONWP0FHYy27KUfSeg7dnAOcm.webp",
+      "trailer_url": "https://qpd2b8fxntfab8d5s3n9qtnc.abrtech.top/xG3m/Movie/2023/Cold.Copy.2023/SUB/Cold.Copy.2023.Trailer.mp4",
+      "summary": "گزارش غیرمنتظره، فیلمی جنایی معمایی مهیج به کارگردانی روکسان هلبِرگ (Roxine Helberg) است. میا اسکات، دانشجوی جاه‌طلب روزنامه‌نگاری، تلاش می‌کند تا نظر دیان هیگر، خبرنگار مشهور و بی‌رحم، را جلب کند. در این مسیر، میا برای موفقیت حاضر می‌شود حقیقت را تحریف کرده و داستانی ساختگی درباره نوجوانی به نام ایگور نواک ارائه دهد.",
+      "director": "Roxine Helberg",
+      "actors": "Bel Powley، Tracee Ellis Ross، Jacob Tremblay، Nesta Cooper، Ekaterina Baker، James Tupper",
+      "qualities_json": "{\"1080p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.1080p.WEB-DL.Farsi.2Dubbed.Film2Media.mkv?v=645829658990\", \"720p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.720p.WEB-DL.Farsi.2Dubbed.Film2Media.mkv?v=842481800346\", \"480p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.480p.WEB-DL.Farsi.2Dubbed.Film2Media.mkv?v=810420372035\"}",
+      "download_groups_json": "{\"دوبله فارسی بدون حذفیات (دو زبانه)\": [{\"quality\": \"WEB-DL 1080p\", \"encoder\": \"unknown\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.1080p.WEB-DL.Farsi.2Dubbed.Film2Media.mkv?v=645829658990\"}, {\"quality\": \"WEB-DL 720p\", \"encoder\": \"unknown\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.720p.WEB-DL.Farsi.2Dubbed.Film2Media.mkv?v=842481800346\"}, {\"quality\": \"WEB-DL 480p\", \"encoder\": \"unknown\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.480p.WEB-DL.Farsi.2Dubbed.Film2Media.mkv?v=810420372035\"}, {\"quality\": \"صوت دوبله فارسی\", \"encoder\": \"IRIB\", \"note\": \"دوبله صداوسیما\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.Dubbed.Audio.IRIB.mka?v=886747154425\"}, {\"quality\": \"صوت دوبله فارسی\", \"encoder\": \"Filimo\", \"note\": \"دوبله فیلیمو\", \"url\": \"https://qpd2b8fxntfab8d5s3n9qtnc.abrtech.top/xG3m/Movie/2023/Cold.Copy.2023/DUB/Cold.Copy.2023.AUDIO.Filimo.mka?v=853037149153\"}], \"زیرنویس فارسی چسبیده بدون حذفیات\": [{\"quality\": \"WEB-DL 1080p\", \"encoder\": \"YIFY\", \"note\": \"\", \"url\": \"https://qpd2b8fxntfab8d5s3n9qtnc.abrtech.top/xG3m/Movie/2023/Cold.Copy.2023/SUB/Cold.Copy.2023.1080p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=436519674819\"}, {\"quality\": \"WEB-DL 720p\", \"encoder\": \"YIFY\", \"note\": \"\", \"url\": \"https://qpd2b8fxntfab8d5s3n9qtnc.abrtech.top/xG3m/Movie/2023/Cold.Copy.2023/SUB/Cold.Copy.2023.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=865867509737\"}, {\"quality\": \"WEB-DL 480p\", \"encoder\": \"Film2Media\", \"note\": \"\", \"url\": \"https://qpd2b8fxntfab8d5s3n9qtnc.abrtech.top/xG3m/Movie/2023/Cold.Copy.2023/SUB/Cold.Copy.2023.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=385292732228\"}]}",
+      "seasons_json": "{}",
+      "is_favorite": 0,
+      "source_url": "https://www.f2mk.top/51887/cold-copy-2023/",
+      "is_updated": 0,
+      "updated_at": 0.0,
+      "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     }
   ]
 }
