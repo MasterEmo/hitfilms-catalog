@@ -1,6 +1,6 @@
 {
-  "version": 1796905240,
-  "total": 48,
+  "version": 1796906393,
+  "total": 49,
   "items": [
     {
       "id": 1,
@@ -40,7 +40,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 4,
+      "id": 2,
       "title": "KiDnap GAME",
       "category": "سریال",
       "home_section": "سریال‌های به‌روز شده",
@@ -77,7 +77,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 5,
+      "id": 3,
       "title": "Four Minus Three 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -114,7 +114,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 6,
+      "id": 4,
       "title": "Los vencedores 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -151,7 +151,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 7,
+      "id": 5,
       "title": "The Christmas Switch 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -188,7 +188,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 8,
+      "id": 6,
       "title": "Drummer Boy 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -225,7 +225,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 9,
+      "id": 7,
       "title": "Drishyam: The Conclusion 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -262,7 +262,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 10,
+      "id": 8,
       "title": "Clayface 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -299,7 +299,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 11,
+      "id": 9,
       "title": "How to Rob a Bank 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -336,7 +336,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 12,
+      "id": 10,
       "title": "Blind Game 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -373,7 +373,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 13,
+      "id": 11,
       "title": "Wildwood 2026",
       "category": "انیمیشن",
       "home_section": "فیلم‌های به‌روز شده",
@@ -410,7 +410,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 14,
+      "id": 12,
       "title": "The Grand Master 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -447,7 +447,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 15,
+      "id": 13,
       "title": "Gajab Raat 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -484,7 +484,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 16,
+      "id": 14,
       "title": "Andharan: The Hunter 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -521,7 +521,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 17,
+      "id": 15,
       "title": "Klara and the Sun 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -558,7 +558,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 19,
+      "id": 16,
       "title": "The Night Driver 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های دوبله فارسی",
@@ -595,7 +595,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 20,
+      "id": 17,
       "title": "Omega 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -632,7 +632,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 21,
+      "id": 18,
       "title": "Signal",
       "category": "سریال",
       "home_section": "سریال‌های کره‌ای",
@@ -669,7 +669,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 22,
+      "id": 19,
       "title": "The Chosen",
       "category": "سریال",
       "home_section": "سریال‌های به‌روز شده",
@@ -706,7 +706,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 23,
+      "id": 20,
       "title": "Omur Usta",
       "category": "سریال",
       "home_section": "سریال‌های ترکی",
@@ -743,7 +743,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 25,
+      "id": 21,
       "title": "Miracles of the ER",
       "category": "سریال",
       "home_section": "سریال‌های کره‌ای",
@@ -780,7 +780,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 26,
+      "id": 22,
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "category": "انیمه",
       "home_section": "انیمه",
@@ -817,7 +817,7 @@
       "showcase_sections_json": "[\"انیمه\"]"
     },
     {
-      "id": 28,
+      "id": 23,
       "title": "Marshals",
       "category": "سریال",
       "home_section": "سریال‌های به‌روز شده",
@@ -854,7 +854,7 @@
       "showcase_sections_json": "[]"
     },
     {
-      "id": 29,
+      "id": 24,
       "title": "One Year to Live, Buy a Man 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -891,7 +891,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 30,
+      "id": 25,
       "title": "Capture 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -928,7 +928,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 31,
+      "id": 26,
       "title": "The Snare 2025",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -965,7 +965,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 32,
+      "id": 27,
       "title": "Presidentin kyyditys 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1002,7 +1002,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 33,
+      "id": 28,
       "title": "The Further Mis-Adventures of Cliff Booth 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1039,7 +1039,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 34,
+      "id": 29,
       "title": "The Man with the Bag 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1076,7 +1076,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 35,
+      "id": 30,
       "title": "The Rose of Versailles 2025",
       "category": "انیمه",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1113,7 +1113,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"سریال دوبله فارسی\"]"
     },
     {
-      "id": 36,
+      "id": 31,
       "title": "Focker In-Law 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1150,7 +1150,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 37,
+      "id": 32,
       "title": "Dastaar 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1187,7 +1187,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 38,
+      "id": 33,
       "title": "The Love Hypothesis 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1224,7 +1224,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 39,
+      "id": 34,
       "title": "DreamQuil 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1261,7 +1261,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 40,
+      "id": 35,
       "title": "The Designer 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1298,7 +1298,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 41,
+      "id": 36,
       "title": "The Hunchback, Soul of Paris 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1335,7 +1335,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 42,
+      "id": 37,
       "title": "The Gallerist 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1372,7 +1372,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 43,
+      "id": 38,
       "title": "7 Dogs 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1409,7 +1409,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 44,
+      "id": 39,
       "title": "Scene 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1446,7 +1446,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 45,
+      "id": 40,
       "title": "ChaO 2025",
       "category": "انیمه",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1483,7 +1483,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"سریال دوبله فارسی\"]"
     },
     {
-      "id": 46,
+      "id": 41,
       "title": "Teki Cometh 2024",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1520,7 +1520,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 47,
+      "id": 42,
       "title": "The Last Duel 2021",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1557,7 +1557,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 48,
+      "id": 43,
       "title": "Franz",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1594,7 +1594,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 49,
+      "id": 44,
       "title": "The Symphony of Dance 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1631,7 +1631,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 50,
+      "id": 45,
       "title": "La boda 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1668,7 +1668,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     },
     {
-      "id": 51,
+      "id": 46,
       "title": "Comrade Kalyan 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1705,7 +1705,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 52,
+      "id": 47,
       "title": "Children of Heaven 2026",
       "category": "فیلم",
       "home_section": "فیلم‌های به‌روز شده",
@@ -1742,7 +1742,7 @@
       "showcase_sections_json": "[\"فیلم‌های به‌روز شده\", \"فیلم دوبله فارسی\"]"
     },
     {
-      "id": 53,
+      "id": 48,
       "title": "What a Boss Wants",
       "category": "سریال",
       "home_section": "سریال کره‌ای",
@@ -1777,6 +1777,43 @@
       "is_updated": 0,
       "updated_at": 0.0,
       "showcase_sections_json": "[\"سریال کره‌ای\"]"
+    },
+    {
+      "id": 49,
+      "title": "Long Day’s Journey Into Night 2025",
+      "category": "فیلم",
+      "home_section": "فیلم‌های به‌روز شده",
+      "episode_tag": "نسخه رسمی",
+      "has_dub": 0,
+      "has_sub": 1,
+      "is_pinned": 0,
+      "year": "2025",
+      "genre": "درام",
+      "country": "United States",
+      "language": "English",
+      "duration": "نامشخص",
+      "release_date": "1405/09/19",
+      "imdb_score": "8.2",
+      "satisfaction": "100%",
+      "encoder": "YIFY",
+      "subtitle_note": "زیرنویس فارسی چسبیده بدون حذفیات",
+      "dub_info": "",
+      "likes": 120,
+      "dislikes": 5,
+      "poster_url": "https://www.myf2m.net/wp-content/uploads/2026/12/5-360x480.jpg",
+      "header_bg_url": "https://www.myf2m.net/wp-content/uploads/2026/12/6.jpg",
+      "trailer_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Day.s.Journey.Into.Night.2025_t.mp4",
+      "summary": "در طول یک روز، زوجی به نام‌های مری و جیمز تایرون به همراه دو پسرشان، جیمی و ادموند، با اعتیاد مری به مرفین دست‌وپنجه نرم می‌کنند و در جریان سلسله‌ای از بحث‌های پرتنش و احساسی، بر سر گذشته‌شان با یکدیگر روبه‌رو می‌شوند.",
+      "director": "Jonathan Kent",
+      "actors": "Jessica Lange، Ed Harris، Ben Foster، Colin Morgan",
+      "qualities_json": "{\"1080p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.1080p.WEB-DL.6CH.YIFY.Farsi.Sub.Film2Media.mkv?v=193394659531\", \"720p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=482600965658\", \"480p\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.1080p.WEB-DL.6CH.YIFY.Farsi.Sub.Film2Media.mkv?v=193394659531\"}",
+      "download_groups_json": "{\"زیرنویس فارسی چسبیده بدون حذفیات\": [{\"quality\": \"WEB-DL 1080p\", \"encoder\": \"YIFY\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.1080p.WEB-DL.6CH.YIFY.Farsi.Sub.Film2Media.mkv?v=193394659531\"}, {\"quality\": \"WEB-DL 1080p 10bit x265\", \"encoder\": \"PSA\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=904613827758\"}, {\"quality\": \"WEB-DL 720p\", \"encoder\": \"YIFY\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=482600965658\"}, {\"quality\": \"WEB-DL 720p 10bit x265\", \"encoder\": \"PSA\", \"note\": \"\", \"url\": \"https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2025/Long.Days.Journey.Into.Night.2025/SUB/Long.Days.Journey.Into.Night.2025.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=368230132956\"}]}",
+      "seasons_json": "{}",
+      "is_favorite": 0,
+      "source_url": "https://www.myf2m.net/91169/long-days-journey-into-night-2025/",
+      "is_updated": 0,
+      "updated_at": 0.0,
+      "showcase_sections_json": "[\"فیلم‌های به‌روز شده\"]"
     }
   ]
 }
